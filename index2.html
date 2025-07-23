@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinVision - Smart Financial Analytics Dashboard</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>tailwind.config={theme:{extend:{colors:{primary:'#3b82f6',secondary:'#10b981'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <style>
+        :where([class^="ri-"])::before { content: "\f3c2"; }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-section {
+            background-image: url('https://readdy.ai/api/search-image?query=modern%20financial%20dashboard%20interface%20with%20clean%20design%2C%20blue%20gradient%20on%20right%20side%20only%2C%20left%20side%20completely%20white%20for%20text%20placement%2C%20showing%20charts%20and%20data%20visualization%2C%20professional%20fintech%20look%2C%20subtle%20grid%20patterns%2C%20high-end%20financial%20technology%20aesthetic%2C%20perfect%20for%20hero%20section%20background&width=1600&height=800&seq=1&orientation=landscape');
+            background-size: cover;
+            background-position: center right;
+            background-repeat: no-repeat;
+        }
+        input:focus {
+            outline: none;
+        }
+        input[type="number"]::-webkit-inner-spin-button,
+        input[type="number"]::-webkit-outer-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm py-4 px-6 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="#" class="text-2xl font-['Pacifico'] text-primary">logo</a>
+            
+            <div class="hidden lg:flex items-center space-x-8">
+                <a href="#" class="text-gray-700 hover:text-primary transition-colors font-medium">Products</a>
+                <a href="#" class="text-gray-700 hover:text-primary transition-colors font-medium">Solutions</a>
+                <a href="#" class="text-gray-700 hover:text-primary transition-colors font-medium">Pricing</a>
+                <a href="#" class="text-gray-700 hover:text-primary transition-colors font-medium">About</a>
+                <a href="#" class="text-gray-700 hover:text-primary transition-colors font-medium">Contact</a>
+            </div>
+            
+            <div class="flex items-center space-x-4">
+                <a href="#" class="text-gray-700 hover:text-primary transition-colors font-medium whitespace-nowrap">Log in</a>
+                <a href="#" class="bg-primary text-white px-5 py-2 !rounded-button font-medium hover:bg-primary/90 transition-colors whitespace-nowrap">Sign Up</a>
+                
+                <button class="lg:hidden w-10 h-10 flex items-center justify-center">
+                    <i class="ri-menu-line text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section min-h-[600px] flex items-center">
+        <div class="w-full max-w-7xl mx-auto px-6 py-20">
+            <div class="max-w-xl">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 leading-tight mb-4">Transform Your Financial Future with Smart Analytics</h1>
+                <p class="text-lg text-gray-700 mb-8">Get real-time insights, manage your portfolio, and make data-driven decisions with our powerful financial dashboard.</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#" class="bg-primary text-white px-6 py-3 !rounded-button font-medium hover:bg-primary/90 transition-colors whitespace-nowrap">Start Free Trial</a>
+                    <a href="#" class="border border-gray-300 bg-white text-gray-700 px-6 py-3 !rounded-button font-medium hover:bg-gray-50 transition-colors flex items-center whitespace-nowrap">
+                        <div class="w-5 h-5 flex items-center justify-center mr-2">
+                            <i class="ri-play-circle-line"></i>
+                        </div>
+                        Watch Demo
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Features Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Powerful Features for Financial Success</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Our comprehensive suite of tools helps you track, analyze, and optimize your financial performance.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-white p-8 rounded-lg shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="ri-line-chart-line text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Real-time Analytics</h3>
+                    <p class="text-gray-600">Monitor your financial metrics in real-time with customizable dashboards and instant notifications on key performance indicators.</p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="bg-white p-8 rounded-lg shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 bg-green-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="ri-funds-box-line text-secondary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Portfolio Management</h3>
+                    <p class="text-gray-600">Track and optimize your investment portfolio with advanced allocation tools, performance metrics, and rebalancing recommendations.</p>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="bg-white p-8 rounded-lg shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 bg-red-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="ri-shield-check-line text-red-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Risk Assessment</h3>
+                    <p class="text-gray-600">Identify potential risks with our AI-powered analysis tools that evaluate market conditions and provide actionable insights.</p>
+                </div>
+                
+                <!-- Feature 4 -->
+                <div class="bg-white p-8 rounded-lg shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 bg-purple-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="ri-file-chart-line text-purple-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Automated Reporting</h3>
+                    <p class="text-gray-600">Generate comprehensive financial reports with just a few clicks, saving you hours of manual work and ensuring accuracy.</p>
+                </div>
+                
+                <!-- Feature 5 -->
+                <div class="bg-white p-8 rounded-lg shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="ri-notification-3-line text-amber-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Smart Alerts</h3>
+                    <p class="text-gray-600">Set up personalized alerts for market changes, portfolio performance, and financial goals to stay informed at all times.</p>
+                </div>
+                
+                <!-- Feature 6 -->
+                <div class="bg-white p-8 rounded-lg shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 bg-teal-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="ri-secure-payment-line text-teal-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Secure Integration</h3>
+                    <p class="text-gray-600">Connect securely with your bank accounts, investment platforms, and financial services for a complete financial overview.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Preview -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Powerful Dashboard at Your Fingertips</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Experience our intuitive interface designed to make financial management simple and effective.</p>
+            </div>
+            
+            <div class="relative bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100">
+                <img src="https://readdy.ai/api/search-image?query=professional%20financial%20dashboard%20interface%20with%20multiple%20charts%2C%20data%20visualization%2C%20clean%20modern%20UI%2C%20dark%20blue%20and%20light%20blue%20color%20scheme%2C%20showing%20portfolio%20performance%2C%20stock%20trends%2C%20and%20financial%20metrics%2C%20high%20quality%20detailed%20interface%20with%20realistic%20data%20and%20charts&width=1200&height=700&seq=2&orientation=landscape" 
+                     alt="Financial Dashboard Interface" 
+                     class="w-full h-auto object-cover object-top">
+                
+                <!-- Callout annotations -->
+                <div class="absolute top-[15%] left-[20%] bg-white rounded-lg shadow-md p-3 border border-primary">
+                    <p class="text-sm font-medium text-primary">Real-time Market Data</p>
+                </div>
+                
+                <div class="absolute top-[40%] right-[25%] bg-white rounded-lg shadow-md p-3 border border-secondary">
+                    <p class="text-sm font-medium text-secondary">Portfolio Performance</p>
+                </div>
+                
+                <div class="absolute bottom-[25%] left-[30%] bg-white rounded-lg shadow-md p-3 border border-purple-500">
+                    <p class="text-sm font-medium text-purple-500">Risk Analysis</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Why Choose Our Platform</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Our solution delivers measurable results that help you achieve your financial goals.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Benefit 1 -->
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="ri-speed-up-line text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Increase Efficiency</h3>
+                    <p class="text-4xl font-bold text-primary mb-3">42%</p>
+                    <p class="text-gray-600">Reduction in time spent on financial analysis and reporting tasks, allowing you to focus on strategic decision-making.</p>
+                </div>
+                
+                <!-- Benefit 2 -->
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="ri-shield-check-line text-red-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Reduce Risk</h3>
+                    <p class="text-4xl font-bold text-red-500 mb-3">68%</p>
+                    <p class="text-gray-600">Our clients report significant reduction in investment risk through our advanced predictive analytics and early warning systems.</p>
+                </div>
+                
+                <!-- Benefit 3 -->
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="ri-line-chart-line text-secondary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Make Informed Decisions</h3>
+                    <p class="text-4xl font-bold text-secondary mb-3">3.2x</p>
+                    <p class="text-gray-600">Improvement in decision-making accuracy with our data-driven insights and comprehensive financial analysis tools.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Trusted by Industry Leaders</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Join thousands of satisfied customers who have transformed their financial management.</p>
+            </div>
+            
+            <!-- Stats -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-16">
+                <div class="text-center">
+                    <p class="text-4xl font-bold text-primary mb-2">10,000+</p>
+                    <p class="text-gray-600">Active Users</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-4xl font-bold text-primary mb-2">99.9%</p>
+                    <p class="text-gray-600">Uptime</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-4xl font-bold text-primary mb-2">$2.5B+</p>
+                    <p class="text-gray-600">Assets Managed</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-4xl font-bold text-primary mb-2">4.8/5</p>
+                    <p class="text-gray-600">Customer Rating</p>
+                </div>
+            </div>
+            
+            <!-- Testimonials -->
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-8 rounded-lg shadow-sm border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">"This platform has completely transformed how we manage our investment portfolio. The real-time analytics and risk assessment tools have been game-changers for our financial strategy."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center mr-4">
+                            <i class="ri-user-3-line text-gray-500"></i>
+                        </div>
+                        <div>
+                            <p class="font-medium text-gray-900">Jennifer Richardson</p>
+                            <p class="text-sm text-gray-500">CFO, Horizon Investments</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-8 rounded-lg shadow-sm border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">"The automated reporting feature alone has saved our team countless hours each month. The insights we've gained have directly contributed to a 27% increase in our portfolio performance."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center mr-4">
+                            <i class="ri-user-3-line text-gray-500"></i>
+                        </div>
+                        <div>
+                            <p class="font-medium text-gray-900">Michael Thornton</p>
+                            <p class="text-sm text-gray-500">Investment Director, Apex Capital</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-8 rounded-lg shadow-sm border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-fill text-yellow-400"></i>
+                        <i class="ri-star-half-fill text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">"As a financial advisor, I need reliable tools that help me serve my clients better. This platform provides exactly that with its comprehensive analytics and intuitive interface."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center mr-4">
+                            <i class="ri-user-3-line text-gray-500"></i>
+                        </div>
+                        <div>
+                            <p class="font-medium text-gray-900">Sophia Martinez</p>
+                            <p class="text-sm text-gray-500">Senior Financial Advisor, Wealth Partners</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Client Logos -->
+            <div class="flex flex-wrap justify-center items-center gap-8 opacity-70">
+                <div class="flex items-center">
+                    <i class="ri-microsoft-fill text-3xl text-gray-500 mr-2"></i>
+                    <span class="text-gray-500 font-medium">Microsoft</span>
+                </div>
+                <div class="flex items-center">
+                    <i class="ri-amazon-fill text-3xl text-gray-500 mr-2"></i>
+                    <span class="text-gray-500 font-medium">Amazon</span>
+                </div>
+                <div class="flex items-center">
+                    <i class="ri-netflix-fill text-3xl text-gray-500 mr-2"></i>
+                    <span class="text-gray-500 font-medium">Netflix</span>
+                </div>
+                <div class="flex items-center">
+                    <i class="ri-google-fill text-3xl text-gray-500 mr-2"></i>
+                    <span class="text-gray-500 font-medium">Google</span>
+                </div>
+                <div class="flex items-center">
+                    <i class="ri-apple-fill text-3xl text-gray-500 mr-2"></i>
+                    <span class="text-gray-500 font-medium">Apple</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="py-20 bg-white" id="pricing">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Simple, Transparent Pricing</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Choose the plan that fits your needs and scale as you grow.</p>
+                
+                <!-- Billing Toggle -->
+                <div class="flex items-center justify-center mt-8">
+                    <span class="text-gray-600 mr-3">Monthly</span>
+                    <label class="relative inline-block w-12 h-6 rounded-full bg-gray-200 cursor-pointer">
+                        <input type="checkbox" class="sr-only peer" id="billing-toggle">
+                        <span class="absolute left-1 top-1 w-4 h-4 rounded-full bg-white transition-all peer-checked:left-7 peer-checked:bg-white"></span>
+                        <span class="absolute inset-0 rounded-full bg-gray-200 peer-checked:bg-primary transition-colors"></span>
+                    </label>
+                    <span class="text-gray-600 ml-3">Annual <span class="text-green-500 text-sm">Save 20%</span></span>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Starter Plan -->
+                <div class="bg-white p-8 rounded-lg shadow-sm border border-gray-200 hover:shadow-md transition-shadow">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Starter</h3>
+                    <div class="flex items-end mb-6">
+                        <span class="text-4xl font-bold" id="starter-price">$29</span>
+                        <span class="text-gray-500 ml-2 mb-1">/month</span>
+                    </div>
+                    <p class="text-gray-600 mb-6">Perfect for individuals and small investors just getting started.</p>
+                    
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mr-2 mt-0.5 text-primary">
+                                <i class="ri-check-line"></i>
+                            </div>
+                            <span class="text-gray-600">Basic portfolio tracking</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mr-2 mt-0.5 text-primary">
+                                <i class="ri-check-line"></i>
+                            </div>
+                            <span class="text-gray-600">5 custom reports per month</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mr-2 mt-0.5 text-primary">
+                                <i class="ri-check-line"></i>
+                            </div>
+                            <span class="text-gray-600">Email support</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mr-2 mt-0.5 text-primary">
+                                <i class="ri-check-line"></i>
+                            </div>
+                            <span class="text-gray-600">1 user</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="#" class="block text-center w-full py-3 border border-primary text-primary !rounded-button font-medium hover:bg-primary/5 transition-colors whitespace-nowrap">Get Started</a>
+                </div>
+                
+                <!-- Professional Plan -->
+                <div class="bg-white p-8 rounded-lg shadow-md border-2 border-primary relative">
+                    <div class="absolute top-0 right-0 bg-primary text-white text-xs font-bold px-3 py-1 transform translate-y-0 rounded-br-lg rounded-tl-lg">
+                        MOST POPULAR
+                    </div>
+                    
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Professional</h3>
+                    <div class="flex items-end mb-6">
+                        <span class="text-4xl font-bold" id="pro-price">$79</span>
+                        <span class="text-gray-500 ml-2 mb-1">/month</span>
+                    </div>
+                    <p class="text-gray-600 mb-6">Ideal for serious investors and small financial teams.</p>
+                    
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mr-2 mt-0.5 text-primary">
+                                <i class="ri-check-line"></i>
+                            </div>
+                            <span class="text-gray-600">Advanced portfolio analytics</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mr-2 mt-0.5 text-primary">
+                                <i class="ri-check-line"></i>
+                            </div>
+                            <span class="text-gray-600">Unlimited custom reports</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mr-2 mt-0.5 text-primary">
+                                <i class="ri-check-line"></i>
+                            </div>
+                            <span class="text-gray-600">Priority email & chat support</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mr-2 mt-0.5 text-primary">
+                                <i class="ri-check-line"></i>
+                            </div>
+                            <span class="text-gray-600">5 users</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mr-2 mt-0.5 text-primary">
+                                <i class="ri-check-line"></i>
+                            </div>
+                            <span class="text-gray-600">Risk assessment tools</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="#" class="block text-center w-full py-3 bg-primary text-white !rounded-button font-medium hover:bg-primary/90 transition-colors whitespace-nowrap">Get Started</a>
+                </div>
+                
+                <!-- Enterprise Plan -->
+                <div class="bg-white p-8 rounded-lg shadow-sm border border-gray-200 hover:shadow-md transition-shadow">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Enterprise</h3>
+                    <div class="flex items-end mb-6">
+                        <span class="text-4xl font-bold" id="enterprise-price">$199</span>
+                        <span class="text-gray-500 ml-2 mb-1">/month</span>
+                    </div>
+                    <p class="text-gray-600 mb-6">Complete solution for investment firms and financial institutions.</p>
+                    
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mr-2 mt-0.5 text-primary">
+                                <i class="ri-check-line"></i>
+                            </div>
+                            <span class="text-gray-600">Enterprise-grade analytics</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mr-2 mt-0.5 text-primary">
+                                <i class="ri-check-line"></i>
+                            </div>
+                            <span class="text-gray-600">Custom API integrations</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mr-2 mt-0.5 text-primary">
+                                <i class="ri-check-line"></i>
+                            </div>
+                            <span class="text-gray-600">24/7 dedicated support</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mr-2 mt-0.5 text-primary">
+                                <i class="ri-check-line"></i>
+                            </div>
+                            <span class="text-gray-600">Unlimited users</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mr-2 mt-0.5 text-primary">
+                                <i class="ri-check-line"></i>
+                            </div>
+                            <span class="text-gray-600">Advanced security features</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="#" class="block text-center w-full py-3 border border-gray-300 text-gray-700 !rounded-button font-medium hover:bg-gray-50 transition-colors whitespace-nowrap">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-primary bg-opacity-5">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Ready to Transform Your Financial Management?</h2>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-8">Start your 14-day free trial today. No credit card required.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#" class="bg-primary text-white px-8 py-3 !rounded-button font-medium hover:bg-primary/90 transition-colors whitespace-nowrap">Start Free Trial</a>
+                <a href="#" class="border border-gray-300 bg-white text-gray-700 px-8 py-3 !rounded-button font-medium hover:bg-gray-50 transition-colors whitespace-nowrap">Schedule Demo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-12">
+                <!-- Company Info -->
+                <div class="lg:col-span-2">
+                    <a href="#" class="text-2xl font-['Pacifico'] text-white mb-4 inline-block">logo</a>
+                    <p class="text-gray-400 mb-6">Empowering financial professionals with intelligent analytics and portfolio management tools.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-800 hover:bg-primary transition-colors">
+                            <i class="ri-twitter-x-line"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-800 hover:bg-primary transition-colors">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-800 hover:bg-primary transition-colors">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-800 hover:bg-primary transition-colors">
+                            <i class="ri-instagram-line"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Product</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Features</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Pricing</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Integrations</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Updates</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Roadmap</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Support Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Help Center</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Documentation</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">API Reference</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Community</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Newsletter -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Stay Updated</h3>
+                    <p class="text-gray-400 mb-4">Subscribe to our newsletter for the latest updates and insights.</p>
+                    <form class="flex">
+                        <input type="email" placeholder="Your email" class="bg-gray-800 text-white px-4 py-2 rounded-l-lg border-none w-full focus:ring-2 focus:ring-primary" required>
+                        <button type="submit" class="bg-primary text-white px-4 py-2 rounded-r-lg hover:bg-primary/90 transition-colors whitespace-nowrap">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">&copy; 2025 FinVision. All rights reserved.</p>
+                
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">Terms of Service</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">Cookie Policy</a>
+                </div>
+                
+                <div class="flex items-center mt-4 md:mt-0">
+                    <div class="flex items-center mr-4">
+                        <i class="ri-visa-line text-2xl text-gray-400 mr-2"></i>
+                        <i class="ri-mastercard-line text-2xl text-gray-400 mr-2"></i>
+                        <i class="ri-paypal-line text-2xl text-gray-400"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script id="pricing-toggle">
+        document.addEventListener('DOMContentLoaded', function() {
+            const billingToggle = document.getElementById('billing-toggle');
+            const starterPrice = document.getElementById('starter-price');
+            const proPrice = document.getElementById('pro-price');
+            const enterprisePrice = document.getElementById('enterprise-price');
+            
+            const monthlyPrices = {
+                starter: '$29',
+                pro: '$79',
+                enterprise: '$199'
+            };
+            
+            const annualPrices = {
+                starter: '$23',
+                pro: '$63',
+                enterprise: '$159'
+            };
+            
+            billingToggle.addEventListener('change', function() {
+                if (this.checked) {
+                    // Annual pricing
+                    starterPrice.textContent = annualPrices.starter;
+                    proPrice.textContent = annualPrices.pro;
+                    enterprisePrice.textContent = annualPrices.enterprise;
+                } else {
+                    // Monthly pricing
+                    starterPrice.textContent = monthlyPrices.starter;
+                    proPrice.textContent = monthlyPrices.pro;
+                    enterprisePrice.textContent = monthlyPrices.enterprise;
+                }
+            });
+        });
+    </script>
+    <script id="mobile-menu">
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuButton = document.querySelector('.ri-menu-line').parentElement;
+            
+            // This is a placeholder for mobile menu functionality
+            // In a real implementation, you would create a mobile menu that appears when clicked
+            menuButton.addEventListener('click', function() {
+                alert('Mobile menu would open here');
+            });
+        });
+    </script>
+</body>
+</html>
