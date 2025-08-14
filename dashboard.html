@@ -116,13 +116,13 @@
         </div>
     </div>
     <script>
-        // Load user name from localStorage if available
+        
         const userEmail = Object.keys(localStorage).find(k => k.startsWith('rn_user_'));
         if (userEmail) {
             const user = JSON.parse(localStorage.getItem(userEmail));
             document.getElementById('userName').textContent = user.name;
         }
-        // Image upload logic
+    
         document.getElementById('uploadForm').addEventListener('submit', function(e) {
             e.preventDefault();
             const fileInput = document.getElementById('imgUpload');
@@ -136,7 +136,7 @@
                 reader.readAsDataURL(file);
             }
         });
-        // Load profile image from localStorage if available
+        
         const savedImg = localStorage.getItem('rn_profile_img');
         if (savedImg) {
             document.getElementById('profilePic').src = savedImg;
